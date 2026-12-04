@@ -1,7 +1,7 @@
 # Microsoft 365 Administration
 
 <div align="center">
-  <img src="assets/logo/microsoft-365-logo.jpeg" alt="Microsoft 365 logo" width="760" />
+ 
 </div>
 
 This Microsoft 365 project demonstrates hands-on administration across tenant setup, PowerShell automation, Exchange, SharePoint governance, and security controls.
