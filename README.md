@@ -33,18 +33,18 @@ prove the documented configuration state, not production readiness.
 |---|---|---|
 | [Tenant identity and release controls](01-Tenant-Identity-and-Release-Controls/README.md) | Brands the tenant and controls update rollout. | Configured logo/link, help-desk contact, and targeted-release users. |
 | [Workforce onboarding and department access](02-Workforce-Onboarding-and-Department-Access/README.md) | Provisions users and department access. | Bulk-imported 10 users, assigned E3 licences, completed profiles, created IT/HR/Marketing groups. |
-| [Administration automation proof](03-Administration-Automation-Proof/README.md) | Automates repeatable admin tasks. | Connected to Graph PowerShell and assigned licences by command line. |
+| [Administration automation proof](03-Administration-Automation-Proof/README.md) | Automates repeatable admin tasks. | Connected to Microsoft Graph with least-privilege scopes, checked SKU usage, verified five pilot users, unassigned and reassigned E3 licence with PowerShell. |
 | [Apps and mail readiness](04-Apps-and-Mail-Readiness/README.md) | Deploys client apps and proves mail flow. | Installed Microsoft 365 Apps on a VM, sent Outlook mail, confirmed delivery. |
 | [Mail collaboration and encryption](05-Mail-Collaboration-and-Encryption/README.md) | Provides shared mail routes and protects internal email. | Created shared mailbox/distribution list and validated Message Encryption. |
 | [Team and social collaboration](06-Team-and-Social-Collaboration/README.md) | Enables controlled collaboration. | Validated team creation and internal-only Viva Engage communities/policy. |
 | [Content collaboration and sharing controls](07-Content-Collaboration-and-Sharing-Controls/README.md) | Secures department files and sharing. | Configured SharePoint permissions/versioning and restricted OneDrive sharing. |
 | [Threat protection baseline](08-Threat-Protection-Baseline/README.md) | Protects email and reviews security posture. | Reviewed Secure Score; enabled Standard protection, Safe Links, Safe Attachments, anti-phishing/anti-malware. |
 | [Governance, monitoring, and reporting](09-Governance-Monitoring-and-Reporting/README.md) | Governs data and monitors the tenant. | Created retention/alert/DLP controls, generated reports, scheduled monthly notifications, monitored Service Health. |
-| [Identity security](10-Identity-Security/README.md) | Protects user sign-ins and admin access. | Reviewed per-user MFA, Conditional Access MFA report-only policy, user roles/groups, and sign-in logs. |
+| [Identity security](10-Identity-Security/README.md) | Protects user sign-ins and admin access. | Reviewed MFA and Conditional Access, audited directory roles, checked Evelyn Authenticator methods, and reviewed recent sign-in logs with Graph PowerShell. |
 | [User lifecycle and offboarding](11-User-Lifecycle-and-Offboarding/README.md) | Handles compromised or terminated users safely. | Revoked sessions, reset password, blocked sign-in, converted mailbox to shared, deleted and restored the user. |
 | [Intune device management](12-Intune-Device-Management/README.md) | Manages apps and endpoint security. | Configured automatic MDM enrollment, created a Windows compliance policy, enrolled a Windows VM through Company Portal, and reviewed its Noncompliant remediation state. |
-| [Exchange security and mail flow](13-Exchange-Security-and-Mail-Flow/README.md) | Protects email from forwarding, spam, phishing, and spoofing. | Reviewed forwarding alerts, message trace, anti-spam quarantine, country/language filtering, and SPF/DKIM/DMARC header analysis. |
-| [Purview compliance validation](14-Purview-Compliance-Validation/README.md) | Validates DLP, retention, insider-risk limits, and audit. | Tested Canada Financial Data DLP, credit-card notifications, retention labels/policies, Insider Risk licensing, and audit search. |
+| [Exchange security and mail flow](13-Exchange-Security-and-Mail-Flow/README.md) | Protects email from forwarding, spam, phishing, and spoofing. | Hunted forwarding inbox rules, blocked automatic external forwarding with AutoForwardingMode Off, summarized Get-MessageTraceV2 results, reviewed anti-spam quarantine and SPF/DKIM/DMARC analysis. |
+| [Purview compliance validation](14-Purview-Compliance-Validation/README.md) | Validates DLP, retention, insider-risk limits, and audit. | Tested Canada Financial Data DLP and credit-card notifications, verified DLP/retention policies and unified audit ingestion with Purview PowerShell. |
 
 ## PowerShell automation
 
