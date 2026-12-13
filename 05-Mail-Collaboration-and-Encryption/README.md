@@ -46,7 +46,7 @@ The trace shows the delivered/expanded results for the test message.
 
 In Exchange admin center mail-flow rules, I created the Email Encryption rule for senders inside the organization and applied Microsoft 365 Message Encryption using the Encrypt template.
 
-![Enable Message Encryption rule](screenshots/05-Message-Encryption-Rule-Enabled.png)
+![Enable Message Encryption rule](screenshots/04-Message-Encryption-Rule-Enabled.png)
 
 The rules list shows the Email Encryption rule enabled.
 
@@ -54,7 +54,7 @@ The rules list shows the Email Encryption rule enabled.
 
 I sent an internal test email and opened it in the recipient mailbox to confirm automatic encryption was applied.
 
-![Validate encrypted internal email](screenshots/06-Encrypted-Email-Delivered.png)
+![Validate encrypted internal email](screenshots/05-Encrypted-Email-Delivered.png)
 
 The delivered message displays the “This message is encrypted” banner.
 

@@ -121,6 +121,38 @@ That is why SPF alone is not enough. A message can pass one check but still fail
 alignment with the domain the user sees. DKIM plus DMARC alignment is what helps
 modern providers block or quarantine spoofed mail.
 
+### Hunt forwarding inbox rules with PowerShell
+
+I connected to Exchange Online PowerShell and searched every mailbox for inbox rules that forward, forward as attachment, or redirect mail.
+
+![Forwarding inbox rules hunt](screenshots/06-Forwarding-Inbox-Rules-Hunt.png)
+
+No forwarding inbox rules were returned, which is the expected clean result.
+
+### Check automatic external forwarding controls
+
+I checked the default remote domain and outbound spam filter policy.
+
+![Auto-forwarding controls check](screenshots/07-Auto-Forwarding-Controls-Check.png)
+
+Remote-domain auto-forwarding is disabled (`False`), but outbound spam policy `AutoForwardingMode` is still `Automatic`, so it should be changed to `Off` for a stricter baseline.
+
+### Block automatic external forwarding
+
+I changed the default outbound spam filter policy `AutoForwardingMode` from `Automatic` to `Off` and verified the new value.
+
+![Auto-forwarding mode off](screenshots/08-Auto-Forwarding-Mode-Off.png)
+
+Automatic external forwarding is now blocked at the outbound policy level, reducing data-loss risk from compromised accounts.
+
+### Summarize message trace with PowerShell
+
+I used `Get-MessageTraceV2` for the last seven days and grouped results by status without publishing message subjects or personal addresses.
+
+![Message trace V2 summary](screenshots/09-Message-Trace-V2-Summary.png)
+
+The trace summary shows 28 delivered, 2 failed, and 5 filtered as spam.
+
 ## Outcome
 
 AkinCloud email security now includes forwarding alert review, message-trace

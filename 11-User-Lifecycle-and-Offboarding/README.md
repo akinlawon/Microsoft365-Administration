@@ -103,7 +103,7 @@ transferred, I deleted Daniel's user account.
 ![Delete user](screenshots/06-Delete-User.png)
 
 The confirmation shows Daniel Ivanov was deleted and can be restored from the
-deleted-users list for up to 30 days. The student-number username row is blacked
+deleted-users list for up to 30 days. The personal account identifier row is blacked
 out before publishing.
 
 ### Restore the user

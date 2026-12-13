@@ -7,6 +7,14 @@ IT, HR, and Marketing, automated administration with PowerShell, validated Micro
 365 Apps and mail flow, secured collaboration and email, and implemented governance,
 monitoring, and reporting.
 
+## Highlights
+
+- **Compromise and offboarding playbook:** revoked sessions, reset password, blocked sign-in, converted mailbox to shared, released the E3 licence, deleted and restored the user.
+- **Live DLP validation:** Canada Financial Data policy detected credit-card content sent externally and notified the user.
+- **Email authentication investigation:** used MxToolbox header analysis to explain RFC 5321 vs RFC 5322 sender spoofing and SPF/DKIM/DMARC alignment.
+- **Automated monthly reporting:** Power Automate sends Microsoft 365 usage-report links to department leads every month.
+- **Reusable PowerShell automation:** Graph and Exchange scripts for pilot-user creation, offboarding, tenant security audit, and Exchange security baseline checks.
+
 ## Project summary
 
 I bulk-imported pilot users and assigned Microsoft 365 E3 licences, created department
@@ -37,6 +45,10 @@ prove the documented configuration state, not production readiness.
 | [Intune device management](12-Intune-Device-Management/README.md) | Manages apps and endpoint security. | Reviewed Windows/Android app deployment, app protection, categories, security baselines, BitLocker, and Defender Antivirus options. |
 | [Exchange security and mail flow](13-Exchange-Security-and-Mail-Flow/README.md) | Protects email from forwarding, spam, phishing, and spoofing. | Reviewed forwarding alerts, message trace, anti-spam quarantine, country/language filtering, and SPF/DKIM/DMARC header analysis. |
 | [Purview compliance validation](14-Purview-Compliance-Validation/README.md) | Validates DLP, retention, insider-risk limits, and audit. | Tested Canada Financial Data DLP, credit-card notifications, retention labels/policies, Insider Risk licensing, and audit search. |
+
+## PowerShell automation
+
+Reusable Microsoft Graph and Exchange Online scripts are in [`scripts/`](scripts/README.md), including pilot-user creation, user offboarding, tenant security audit export, and Exchange security baseline checks. Scripts support `-WhatIf` where changes are made.
 
 ## Lab environment
 

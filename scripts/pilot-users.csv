@@ -1,0 +1,6 @@
+DisplayName,GivenName,Surname,UserPrincipalName,MailNickname,Department,JobTitle,UsageLocation,ManagerUserPrincipalName
+Amara Okafor,Amara,Okafor,amara.okafor@akincloud.onmicrosoft.com,amara.okafor,IT,IT Manager,CA,
+Liam Chen,Liam,Chen,liam.chen@akincloud.onmicrosoft.com,liam.chen,IT,Systems Administrator,CA,amara.okafor@akincloud.onmicrosoft.com
+Emma Brown,Emma,Brown,emma.brown@akincloud.onmicrosoft.com,emma.brown,HR,HR Manager,CA,
+Evelyn Taylor,Evelyn,Taylor,evelyn.taylor@akincloud.onmicrosoft.com,evelyn.taylor,Marketing,Marketing Manager,CA,
+Henry Kim,Henry,Kim,henry.kim@akincloud.onmicrosoft.com,henry.kim,Marketing,Marketing Specialist,CA,evelyn.taylor@akincloud.onmicrosoft.com

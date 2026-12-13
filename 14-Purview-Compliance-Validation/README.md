@@ -102,6 +102,22 @@ to be captured after the jobs finish. As an admin, I would wait for completion,
 export results, and use them to investigate who accessed, changed, shared, or
 deleted company data.
 
+### Verify unified audit ingestion with PowerShell
+
+I checked unified audit ingestion and searched SharePoint file operations for the last seven days.
+
+![Unified audit PowerShell](screenshots/07-Unified-Audit-PowerShell.png)
+
+`UnifiedAuditLogIngestionEnabled` is `True`. The SharePoint file-operation search returned no grouped results in that window, so a completed audit-result screenshot still needs a matching activity event.
+
+### Verify DLP and retention policies with PowerShell
+
+I connected to Microsoft Purview PowerShell and listed DLP and retention compliance policies.
+
+![DLP and retention policies PowerShell](screenshots/08-DLP-Retention-Policies-PowerShell.png)
+
+Canada Financial Data and Canada PHIPA DLP policies are enabled. Internal Information, Public Information, email/document retention, and 5-Year Retention policies are enabled.
+
 ## Outcome
 
 Purview validation shows DLP is detecting Canadian financial/credit-card data

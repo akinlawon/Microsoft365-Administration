@@ -65,6 +65,14 @@ I opened the default anti-malware policy and reviewed attachment filtering, noti
 
 The anti-malware policy page shows the configured default settings.
 
+### Verify Defender policies with PowerShell
+
+I verified anti-phishing, Safe Links, and Safe Attachments policies through Exchange Online PowerShell.
+
+![Defender policies PowerShell](screenshots/07-Defender-Policies-PowerShell.png)
+
+Anti-phishing policies are enabled and honor DMARC. The Standard preset anti-phishing policy has targeted-user protection enabled. Safe Attachments policies are enabled with Block action. Safe Links built-in and Standard preset policies are present.
+
 ## Outcome
 
 Defender screenshots show Secure Score, Standard protection review, Safe Links On, Safe Attachments On, anti-phishing On, and anti-malware settings.

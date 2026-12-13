@@ -37,7 +37,47 @@ I created a password profile with forced password change at next sign-in, then u
 
 ![Create users with PowerShell](screenshots/02-Create-Users-with-PowerShell.png)
 
-The PowerShell output shows both users were created and then listed with the existing tenant users. Only the password value, object IDs, and student-number username are blacked out.
+The PowerShell output shows both users were created and then listed with the existing tenant users. Only the password value, object IDs, and personal account identifier are blacked out.
+
+### Connect to Microsoft Graph with least-privilege scopes
+
+I connected to Microsoft Graph using delegated access and requested only the scopes needed for identity, groups, licensing, roles, audit logs, policies, and authentication-method review. I then ran `Get-MgContext` to confirm the connected admin account and granted scopes.
+
+![Connect to Microsoft Graph](screenshots/04-Connect-Microsoft-Graph-Least-Privilege.png)
+
+The terminal confirms successful delegated connection. The client ID is blacked out before publishing.
+
+### Check licence SKU usage
+
+I ran `Get-MgSubscribedSku` to confirm the exact licence SKU names and available seats before assigning or removing licences.
+
+![Licence SKU usage](screenshots/05-Licence-SKU-Usage.png)
+
+The tenant shows `SPE_E3` with 17 consumed, 25 enabled, and 8 available. `FLOW_FREE` shows 1 consumed and 9999 available.
+
+### Check five pilot users and licence status
+
+I queried five pilot users from the CSV sample and checked display name, department, job title, account-enabled state, and assigned licence count.
+
+![Five pilot users licence status](screenshots/06-Five-Pilot-Users-Licence-Status.png)
+
+All five accounts are enabled and each has one assigned licence.
+
+### Unassign Microsoft 365 E3 licence
+
+I removed the `SPE_E3` licence from Henry Kim with `Set-MgUserLicense`, then verified the result. Licence detail returned no assigned licence, Henry's licence count became 0, and tenant E3 consumption dropped from 17 to 16 with 9 available.
+
+![Unassign E3 licence](screenshots/07-Unassign-E3-Licence.png)
+
+The user object ID is blacked out before publishing.
+
+### Assign Microsoft 365 E3 licence back
+
+I set Henry Kim's usage location to Canada (`CA`) and assigned `SPE_E3` back with `Set-MgUserLicense`. Licence detail then showed `SPE_E3`, confirming the assignment worked.
+
+![Assign E3 licence](screenshots/08-Assign-E3-Licence.png)
+
+Usage location matters because Microsoft 365 licences cannot be assigned correctly without it. The user object ID is blacked out before publishing.
 
 ## Outcome
 

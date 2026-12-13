@@ -102,12 +102,57 @@ No antivirus policy exists yet. The next step is to create a Microsoft Defender
 Antivirus profile, assign it to a pilot group, and confirm enrolled devices
 report healthy.
 
+### Verify Intune state with Microsoft Graph
+
+I connected to Microsoft Graph with Intune read scopes and checked managed devices, compliance policies, and device configuration profiles.
+
+![Intune Graph verification](screenshots/08-Intune-Graph-Verification-Empty.png)
+
+No managed devices, compliance policies, or configuration profiles were returned yet. The next step is Windows VM enrollment with compliance and endpoint-security profiles. The client ID is blacked out before publishing.
+
+### Configure automatic MDM enrollment
+
+I set MDM user scope to All and Windows Information Protection user scope to None so Windows devices can automatically enroll in Intune when a work account is added.
+
+![MDM automatic enrollment scope](screenshots/09-MDM-Automatic-Enrollment-Scope.png)
+
+MDM discovery, terms, and compliance URLs are present.
+
+### Create Windows compliance policy
+
+I created `AkinCloud Windows Compliance` for Windows 10 and later and assigned it to all users. The policy requires BitLocker, Secure Boot, code integrity, firewall, antivirus, antispyware, real-time protection, and password controls.
+
+![Windows compliance policy created](screenshots/10-Windows-Compliance-Policy-Created.png)
+
+The policy exists with zero devices reporting yet, pending VM enrollment.
+
+### Enroll Windows VM and review compliance
+
+I enrolled the Windows VM through Company Portal as Evelyn Taylor. Intune evaluated the device against the AkinCloud compliance policy.
+
+![Company Portal noncompliant VM](screenshots/11-Company-Portal-Noncompliant-VM.png)
+
+The device is enrolled but noncompliant: password complexity, firewall, device encryption, and Secure Boot need remediation before it can access company resources.
+
+### Confirm device in Intune admin center
+
+I confirmed the VM appears in Intune Windows devices, managed by Intune, corporate ownership, primary user Evelyn Taylor, with a recent check-in.
+
+![Intune Windows device enrolled](screenshots/12-Intune-Windows-Device-Enrolled.png)
+
+Compliance is currently Noncompliant until password, firewall, encryption, and Secure Boot are remediated.
+
 ## Outcome
 
 I reviewed the main Intune areas needed to manage AkinCloud devices: app
 deployment, app protection, app categories, security baselines, disk encryption,
-and antivirus.
+and antivirus. The screenshots also show the current gaps clearly: no app
+protection, disk-encryption, or antivirus policies have been created yet, and no
+enrolled-device compliance result is shown.
 
-
+The next Intune work is to enroll a Windows 11 test device, create compliance
+and configuration policies, deploy a test app, create BitLocker and Defender
+Antivirus profiles, assign them to a pilot group, and capture the device
+compliance result.
 
 [Back to project overview](../README.md)

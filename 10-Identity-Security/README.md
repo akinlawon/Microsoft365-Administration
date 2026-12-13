@@ -70,6 +70,38 @@ The logs show successful sign-ins, interrupted sign-ins, and failures. This help
 me troubleshoot user access problems and spot unusual sign-in behaviour. Request
 IDs and IP addresses are blacked out before publishing.
 
+### Audit directory role assignments with PowerShell
+
+I used Microsoft Graph PowerShell to list directory role assignments and identify privileged accounts.
+
+![Directory role assignments audit](screenshots/05-Directory-Role-Assignments-Audit.png)
+
+The audit shows two Global Administrators, a User Administrator assignment to review, Exchange Administrator, and Helpdesk Administrator assignments. A personal account identifier is blacked out before publishing. Least-privilege review should confirm every privileged assignment is still required.
+
+### Check Conditional Access policy state with PowerShell
+
+I listed Conditional Access policies through Microsoft Graph PowerShell.
+
+![Conditional Access policy state](screenshots/06-Conditional-Access-Policy-State.png)
+
+The MFA policy state is `enabledForReportingButNotEnforced`, confirming it is still in report-only mode and not yet enforcing MFA.
+
+### Check registered MFA methods
+
+I checked Evelyn Taylor's registered authentication methods through Microsoft Graph PowerShell.
+
+![Evelyn MFA methods](screenshots/07-Evelyn-MFA-Methods.png)
+
+Evelyn has password and Microsoft Authenticator methods registered, so she is ready for Conditional Access MFA enforcement testing.
+
+### Review recent sign-in logs with PowerShell
+
+I pulled the last 10 Entra sign-in logs through Microsoft Graph PowerShell, excluding IP addresses from the published output.
+
+![Sign-in logs PowerShell](screenshots/08-Sign-In-Logs-PowerShell.png)
+
+The logs show successful admin and Evelyn Taylor sign-ins, plus failed credential attempts with error `50126` and a keep-me-signed-in interrupt with error `50140`.
+
 ## Outcome
 
 AkinCloud identity security now includes MFA review, a Conditional Access MFA

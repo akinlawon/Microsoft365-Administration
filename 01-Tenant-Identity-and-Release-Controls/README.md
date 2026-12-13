@@ -21,7 +21,7 @@ I opened Microsoft 365 admin center organization settings and configured the Aki
 
 ![Configure organization branding](screenshots/01-Logo-Theme-and-Link.png)
 
-The screenshot shows the branding panel and configured click-through destination. It does not separately prove the final colour-theme selection because the same image was reused in the source document.
+The screenshot shows the branding panel, theme controls, and configured click-through destination.
 
 ### Add help-desk contact information
 
