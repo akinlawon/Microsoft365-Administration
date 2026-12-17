@@ -29,7 +29,7 @@ prove the documented configuration state, not production readiness.
 
 ## Project categories
 
-| Category | What it does | Lab work |
+| Category | What it does | work |
 |---|---|---|
 | [Tenant identity and release controls](01-Tenant-Identity-and-Release-Controls/README.md) | Brands the tenant and controls update rollout. | Configured logo/link, help-desk contact, and targeted-release users. |
 | [Workforce onboarding and department access](02-Workforce-Onboarding-and-Department-Access/README.md) | Provisions users and department access. | Bulk-imported 10 users, assigned E3 licences, completed profiles, created IT/HR/Marketing groups. |
@@ -50,7 +50,7 @@ prove the documented configuration state, not production readiness.
 
 Reusable Microsoft Graph and Exchange Online scripts are in [`scripts/`](scripts/README.md), including pilot-user creation, user offboarding, tenant security audit export, and Exchange security baseline checks. Scripts support `-WhatIf` where changes are made.
 
-## Lab environment
+## environment
 
 | Item | Configuration |
 |---|---|
@@ -87,7 +87,7 @@ mail-flow validation, Message Encryption, Defender email protection, retention,
 DLP, alerts, usage reporting, monthly report automation, and Service Health
 monitoring.
 
-The result is a working Microsoft 365 lab that reflects the day-to-day work of a
+The result is a working Microsoft 365 that reflects the day-to-day work of a
 Microsoft 365 administrator: onboarding users, assigning licences, managing
 groups and teams, protecting company data, supporting collaboration, checking
 security, and reporting on the health and use of the tenant. It also shows my
