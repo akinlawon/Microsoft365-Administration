@@ -24,8 +24,7 @@ Message Encryption and DLP controls, generated usage reports, scheduled monthly 
 notifications with Power Automate, and monitored Service Health.
 
 The linked sprint pages explain the actions I took step by step and show the screenshot
-evidence for each configuration or validation. This is a simulated lab: screenshots
-prove the documented configuration state, not production readiness.
+evidence for each configuration or validation.
 
 ## Project categories
 
